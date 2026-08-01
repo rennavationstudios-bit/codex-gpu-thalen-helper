@@ -95,7 +95,7 @@ jobs:
         run: ./eng/release-audit.ps1 -Version $env:RELEASE_VERSION -RunInstallerLifecycle
 
       - name: Attest release artifacts
-        uses: actions/attest@a1948c3f048ba23858d222213b7c278aabede763 # v4.1.1
+        uses: actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d # v4.2.1
         with:
           subject-checksums: .artifacts/release/SHA256SUMS.txt
 
